@@ -1,7 +1,13 @@
-<img width="1254" height="1254" alt="claude_theft_auto" src="https://github.com/user-attachments/assets/28d16ffe-3a54-4a64-b01e-36fdde53509e" />
+<p align="center">
+  <img width="200" alt="claude_theft_auto" src="https://github.com/user-attachments/assets/03758973-1734-463b-835c-fc3983f96002" />
+</p>
 
 # Forkstar Games Launcher 
-https://forkstar.ahti.lol/
+
+<p align="left">
+  <img width="28" alt="forkstar games" src="https://github.com/user-attachments/assets/3e7a7040-21dd-4369-850d-f6510fbf0d11" /> https://forkstar.ahti.lol/
+</p>
+
 
 Electron desktop launcher for Claude Theft Auto XI.
 
