@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#111214" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'" />
+  <title>Forkstar Games Launcher · Claude Theft Auto XI</title><link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="launcher-splash" id="launcher-splash" role="status" aria-label="Loading Forkstar Games Launcher">
+    <video class="splash-video" id="splash-video" src="assets/forkstar-loading.mp4" autoplay muted playsinline preload="auto"></video>
+    <div class="splash-name"><strong>FORKSTAR</strong><span>GAMES</span></div>
+    <div class="splash-progress"><i id="splash-progress-fill"></i></div>
+  </section>
+  <div class="app-shell" data-active-view="games">
+    <aside class="sidebar">
+      <button class="brand" data-view="games" aria-label="Forkstar Games Launcher home"><img class="brand-icon" src="assets/forkstar-games-logo.png" alt="" draggable="false" /><span class="brand-copy">FORKSTAR<br /><b>GAMES</b></span></button>
+      <div class="library-title">My library</div>
+      <nav class="library-list" aria-label="Game library"><button class="library-game chosen" data-view="games"><img class="game-icon-image" src="assets/ctaxi-xi-game-icon.png" alt="" draggable="false" /><span>Claude Theft Auto XI</span></button></nav>
+      <nav class="sidebar-links" aria-label="Quick links"><a href="https://keys.ahti.lol/" data-external-link><span class="sidebar-link-mark">↗</span><span><b>Keys</b><small>keys.ahti.lol</small></span></a><a href="https://ahti.lol/" data-external-link><span class="sidebar-link-mark">↗</span><span><b>Ahti’s site</b><small>ahti.lol</small></span></a></nav>
+      <section class="sidebar-about"><h2>ABOUT US</h2><p data-i18n="about_copy">Forkstar makes downloading your torrent easier and safer. Made by Kiki and Ahti.</p></section>
+      <button class="collapse-sidebar" id="collapse-sidebar" aria-label="Collapse sidebar"><span>◀</span><span>▏</span></button>
+    </aside>
+    <main class="main-area">
+      <header class="top-nav"><nav><button class="top-link selected" data-view="games" data-i18n="games">GAMES</button><button class="top-link" data-view="forks" data-i18n="forks">FORKS</button><button class="top-link" data-view="store" data-i18n="store">STORE</button><button class="top-link" data-view="downloads" data-i18n="downloads">DOWNLOADS</button><button class="top-link" data-view="settings" data-i18n="settings">SETTINGS</button><button class="top-link" data-view="support" data-i18n="support">SUPPORT</button></nav></header>
+      <section class="view home-view active-view" id="view-games"><div class="home-backdrop"></div><div class="hero-scrim"></div>
+        <div class="home-copy"><img class="game-logo" src="assets/claude-theft-auto-logo.png" alt="Claude Theft Auto XI" draggable="false" /><p class="game-edition" data-i18n="ready">CLAUDE THEFT AUTO XI · READY TO DOWNLOAD</p><button class="play-button" id="home-download" data-install-open data-i18n="download_game">DOWNLOAD GAME</button><section class="home-guide"><h2 data-i18n="get_started">GET STARTED</h2><ol><li data-i18n="step_location">Choose where to save the game files.</li><li data-i18n="step_continue">Press Continue to connect to the torrent.</li><li data-i18n="step_pause">Pause or resume any time in Downloads.</li><li data-i18n="step_finish">When it’s done, download a fork from the Forks page and follow its setup steps to get emulation working.</li></ol></section></div>
+      </section>
+      <section class="view settings-view" id="view-settings"><aside class="settings-sidebar"><div class="settings-brand"><img class="brand-icon" src="assets/forkstar-games-logo.png" alt="" draggable="false" /><span><b>FORKSTAR GAMES LAUNCHER</b><small>v 1.0.5</small></span></div><h1>Launcher settings</h1><nav class="settings-tabs"><button class="setting-tab active" data-setting="general">General</button><button class="setting-tab" data-setting="downloads">Downloads</button><button class="setting-tab" data-setting="updates">Updates</button><button class="setting-tab" data-setting="local">Local</button></nav></aside>
+        <div class="settings-content">
+          <section class="settings-panel active" data-panel="general">
+            <div class="settings-row language-row"><label>Language</label><button class="language-select" id="language-setting"><span id="current-language">English</span><span>⌄</span></button></div>
+            <label class="settings-row check-row"><span><b>Start when computer starts</b><small>Launch Forkstar when you sign in to Windows</small></span><input type="checkbox" data-preference="autoLaunch" /></label>
+            <label class="settings-row check-row"><span><b>Minimize on close</b><small>Keep Forkstar running in the system tray when closing</small></span><input type="checkbox" data-preference="minimizeOnClose" checked /></label>
+            <div class="settings-row scan-row"><span><b>Scan PC for supported installs</b><small>Scan your computer for supported game files and add them to your library</small></span><button id="scan-button">SCAN NOW</button></div>
+          </section>
+          <section class="settings-panel" data-panel="downloads">
+            <h2 class="settings-panel-title">Download settings</h2>
+            <div class="settings-row"><span><b>Download location</b><small>Files are saved to your selected downloads folder</small></span><button class="setting-action" id="download-location">CHANGE</button></div>
+            <label class="settings-row check-row"><span><b>Limit download bandwidth</b><small>Limit the torrent to 2 MB/s while this is enabled</small></span><input type="checkbox" data-preference="limitBandwidth" /></label>
+          </section>
+          <section class="settings-panel" data-panel="updates">
+            <h2 class="settings-panel-title">Update settings</h2>
+            <div class="settings-row"><span><b>Current version</b><small>Forkstar Games Launcher · 1.0.5</small></span></div>
+            <p class="update-note">Launcher updates are provided with a new installer. Automatic update checks are not configured in this build.</p>
+          </section>
+          <section class="settings-panel" data-panel="local">
+            <h2 class="settings-panel-title">Local game files</h2>
+            <div class="settings-row"><span><b>Game library folders</b><small id="library-folders-label">Choose folders to scan for supported game files</small></span><button class="setting-action" id="add-folder">ADD FOLDER</button></div>
+            <div class="settings-row scan-row"><span><b>Scan library folders</b><small>Check selected folders for the provided Claude Theft Auto XI installer</small></span><button id="scan-local">SCAN NOW</button></div>
+            <div class="settings-row scan-row"><span><b>Uninstall Claude Theft Auto XI</b><small>Remove downloaded game files from the selected install folder</small></span><button class="setting-action" id="uninstall-game">UNINSTALL</button></div>
+          </section>
+        </div>
+      </section>
+      <section class="view forks-view" id="view-forks"><div class="page-content forks-content"><div class="forks-heading"><div><span class="page-kicker">COMMUNITY STATUS · READ ONLY</span><h1>Forks &amp; emulation projects</h1></div><button class="official-link refresh-forks" id="refresh-forks">REFRESH</button></div><p class="forks-note">Progress scores are editorial estimates from PortWatch, not completion guarantees. Forkstar only displays this public status data; it does not download or launch these projects.</p><div class="forks-toolbar"><span id="forks-updated">Loading public tracker…</span><label><span class="sr-only">Filter projects</span><input id="forks-search" type="search" placeholder="Search projects or owners" /></label></div><div class="forks-grid" id="forks-grid" aria-live="polite"></div><p class="forks-message" id="forks-message" hidden></p><footer class="courtesy">With courtesy to <a href="https://portwatch-vi.xyz/" data-external-link>PortWatch</a></footer></div></section>
+      <section class="view downloads-view" id="view-downloads"><div class="page-content"><span class="page-kicker">FORKSTAR GAMES LAUNCHER</span><h1>Downloads</h1><div class="download-card"><div class="download-icon">↓</div><div><h2>Claude Theft Auto XI</h2><p id="torrent-summary">Download directly into Forkstar.</p></div><button class="official-link" data-install-open>START DOWNLOAD</button></div><section class="torrent-panel" aria-live="polite"><div class="torrent-status-line"><strong id="torrent-status">Ready to download</strong><span id="torrent-percent">0%</span></div><div class="progress-track"><span id="torrent-progress"></span></div><small id="torrent-details">Files will be saved to your Forkstar downloads folder.</small><div class="torrent-actions"><button class="setting-action" id="pause-download" hidden>PAUSE</button><button class="setting-action" id="resume-download" hidden>RESUME</button><button class="setting-action" id="cancel-download" hidden>CANCEL DOWNLOAD</button><button class="setting-action" id="open-downloads-folder">OPEN DOWNLOAD FOLDER</button></div></section><h2 class="files-title">Provided game build</h2><div class="download-file"><div><strong>game_scarlett_master.exe</strong><small>Provided game build · 114.6 MB</small></div><button class="official-link" id="save-provided-build">DOWNLOAD FILE</button></div></div></section>
+      <section class="view store-view" id="view-store"><div class="page-content"><span class="page-kicker">FORKSTAR GAMES LAUNCHER</span><h1>Store</h1><div class="store-feature"><div class="store-banner"></div><div><span class="page-kicker">FEATURED GAME</span><h2>Claude Theft Auto XI</h2><p>Your game, now in the Forkstar library.</p><button class="official-link" data-install-open>DOWNLOAD IN FORKSTAR</button></div></div></div></section>
+      <section class="view support-view" id="view-support"><div class="page-content"><span class="page-kicker">FORKSTAR GAMES LAUNCHER</span><h1>Support</h1><div class="download-card"><div class="download-icon">↗</div><div><h2>Reddit</h2><p>Find me on Reddit as u/EdgeDelicious2799.</p></div><a class="official-link" href="https://www.reddit.com/user/EdgeDelicious2799/" data-external-link>OPEN REDDIT PROFILE</a></div></div></section>
+    </main>
+  </div>
+  <section class="language-screen" id="language-screen" aria-modal="true" role="dialog" aria-labelledby="language-title"><div class="language-header"><div class="language-brand"><img class="brand-icon" src="assets/forkstar-games-logo.png" alt="" draggable="false" /><span><b>Forkstar Games Launcher</b><strong id="language-title">Language select</strong></span></div><button class="language-close" id="language-close" aria-label="Close">×</button></div><div class="language-options" id="language-options"></div><footer class="language-footer"><button class="cancel-language" id="cancel-language">CANCEL</button><button class="continue-language" id="continue-language">CONTINUE</button></footer></section>
+  <section class="install-modal" id="install-modal" role="dialog" aria-modal="true" aria-labelledby="install-title"><div class="install-dialog"><header class="install-header"><div class="language-brand"><img class="brand-icon" src="assets/forkstar-games-logo.png" alt="" draggable="false" /><span><b>FORKSTAR GAMES LAUNCHER</b><strong id="install-title">Choose install location</strong></span></div><button class="language-close" id="install-close" aria-label="Close">×</button></header><p class="install-description">Choose where Claude Theft Auto XI will be downloaded and installed.</p><div class="install-location-row"><input id="install-path" type="text" readonly aria-label="Install location" /><button class="install-browse" id="install-browse">BROWSE</button></div><button class="install-reset" id="install-reset">Reset to default</button><div class="install-space"><span>GAME DOWNLOAD</span><strong>Files saved together in this folder</strong></div><label class="install-exe-option"><input id="include-installer-exe" type="checkbox" checked /><span><b>Include CTAXI installer EXE</b><small>Copies the provided installer into the selected folder. It will not run automatically.</small></span></label><footer class="install-footer"><button class="cancel-language" id="install-cancel">CANCEL</button><button class="continue-language" id="install-continue">CONTINUE</button></footer></div></section>
+  <div class="toast" id="toast" role="status"></div><script src="app.js"></script>
+</body>
+</html>

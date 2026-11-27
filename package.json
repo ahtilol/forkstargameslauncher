@@ -1,0 +1,60 @@
+{
+  "name": "forkstar-games-launcher",
+  "version": "1.0.5",
+  "private": true,
+  "type": "module",
+  "main": "main.mjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis --x64 && node scripts/package-download-page.mjs"
+  },
+  "dependencies": {
+    "webtorrent": "^3.0.21"
+  },
+  "overrides": {
+    "ip": "npm:@bybrave/ip2@^3.1.0"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.forkstar.gameslauncher",
+    "productName": "Forkstar Games Launcher",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "main.mjs",
+      "preload.cjs",
+      "package.json",
+      "assets/**/*",
+      "downloads/**/*"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "downloads/game_scarlett_master.exe"
+    ],
+    "win": {
+      "icon": "assets/forkstar-app.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "artifactName": "Forkstar Games Launcher Setup ${version}.${ext}"
+  }
+}
