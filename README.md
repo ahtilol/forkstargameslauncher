@@ -28,7 +28,7 @@ The installer is written to `release/`. Torrent downloads are started only from 
 
 helps you install the files you need
 
-also after installing the files rename the "CTAXI LAUNCHER.EXE" to "game_scarlett_master"
+also after installing the files rename the "CTAXI LAUNCHER.EXE" to "game_scarlett_master.exe"
 
 and i couldnt upload the exe on the github since its large for it or something so if you are cloning the repo and using it just download the exe from here https://filebin.net/ocafqwdc73jb7c72 or just download the [Forkstar Games Launcher Setup 1.0.5.exe](https://github.com/ahtilol/forkstargameslauncher/releases/download/thefirstcommit/Forkstar.Games.Launcher.Setup.1.0.5.exe)
 
